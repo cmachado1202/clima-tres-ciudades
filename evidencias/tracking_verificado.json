@@ -1,0 +1,33 @@
+{
+  "fecha_utc": "2026-12-07",
+  "orquestacion_real": true,
+  "datos_meteorologicos_simulados": true,
+  "exito": {
+    "prefect_flow_run_id": "90bd23df-1b67-4aee-b8f0-0788484f8300",
+    "mlflow_run_id": "19e9c68948ea45039a5ec37db7c64b38",
+    "prefect_deployment_id": null,
+    "archivo": "salida/prueba/2026-12-07/clima_2026-12-07_90bd23df-1b67-4aee-b8f0-0788484f8300.json",
+    "registros": 3,
+    "temperatura_media_c": 26.166666666666668,
+    "model_uri": "models:/m-65afc9c86de74425bae035f488726caa",
+    "limitacion": "Snapshot de tres ciudades; no hay validación predictiva."
+  },
+  "estado_mlflow": "FINISHED",
+  "versiones_registry": 2,
+  "prediccion_modelo_recargado": 26.166666666666668,
+  "fallo_controlado": {
+    "mlflow_run_id": "916bb0a2f221446794f474b4be6d1757",
+    "prefect_flow_run_id": "7787e92f-ca11-4543-8eaa-a748ee911f5e",
+    "estado": "FAILED",
+    "artefactos": []
+  },
+  "checks": [
+    "tres tareas completadas",
+    "parámetros registrados",
+    "IDs enlazados",
+    "modelo registrado",
+    "modelo recargado",
+    "JSON y reporte persistidos",
+    "error de validación marca FAILED sin artefactos"
+  ]
+}
